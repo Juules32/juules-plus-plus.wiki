@@ -9,3 +9,4 @@ When inside the emscripten command prompt, navigate to the repo root folder, the
 ```
 make webassembly
 ```
+To see the webpage, spin up a webserver in the `web` directory ([live-server](https://www.npmjs.com/package/live-server) is an easy way to do this).
