@@ -7,7 +7,7 @@ It does, however, require that you install the [GCC Compiler](https://gcc.gnu.or
 
 `run` first runs `optimized`, then runs the binary with an optional `CL_FLAGS` variable. To specify the flags, use the syntax: `make <target> CL_FLAGS="<flags>"`.
 
-To get a feel for how the engine runs, I recommend the command, which displays additional information with the `-v` flag:
+To get a feel for how the engine runs, I recommend the following command, which displays additional information with the `-v` flag:
 ```Makefile
 make run CL_FLAGS="-v"
 ```
